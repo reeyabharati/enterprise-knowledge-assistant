@@ -1,0 +1,296 @@
+{
+  "summary": {
+    "all": {
+      "questions": 18,
+      "hit@1": 0.333,
+      "hit@3": 0.556,
+      "hit@5": 0.667,
+      "mrr": 0.46
+    },
+    "multi_doc": {
+      "questions": 2,
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "mrr": 0.0
+    },
+    "single_doc": {
+      "questions": 16,
+      "hit@1": 0.375,
+      "hit@3": 0.625,
+      "hit@5": 0.75,
+      "mrr": 0.518
+    }
+  },
+  "answerable": [
+    {
+      "id": 1,
+      "type": "single_doc",
+      "question": "What kinds of organizations is CSF 2.0 meant for, and does their maturity level matter?",
+      "rank": 1,
+      "top_score": 0.724,
+      "retrieved": [
+        "nist_csf_2_0.pdf p5",
+        "nist_csf_2_0.pdf p2",
+        "nist_csf_2_0.pdf p7",
+        "nist_csf_2_0.pdf p5",
+        "nist_csf_2_0.pdf p7"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "single_doc",
+      "question": "What two topics get more emphasis in CSF 2.0 than in earlier versions?",
+      "rank": 2,
+      "top_score": 0.739,
+      "retrieved": [
+        "nist_csf_overview_guide.pdf p3",
+        "nist_csf_2_0.pdf p5",
+        "nist_csf_overview_guide.pdf p3",
+        "nist_csf_2_0.pdf p2",
+        "nist_csf_2_0.pdf p20"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "single_doc",
+      "question": "Why would an organization build current and target profiles?",
+      "rank": null,
+      "top_score": 0.781,
+      "retrieved": [
+        "nist_csf_2_0.pdf p12",
+        "nist_csf_2_0.pdf p11",
+        "nist_csf_2_0.pdf p16",
+        "nist_ai_rmf_1_0.pdf p38",
+        "nist_csf_2_0.pdf p12"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "single_doc",
+      "question": "What are the Quick Start Guides for, and who are they meant to help in particular?",
+      "rank": 2,
+      "top_score": 0.693,
+      "retrieved": [
+        "nist_csf_2_0.pdf p14",
+        "nist_csf_2_0.pdf p5",
+        "nist_csf_2_0.pdf p14",
+        "nist_csf_2_0.pdf p14",
+        "nist_csf_overview_guide.pdf p4"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "single_doc",
+      "question": "Does the CSF give one fixed way to implement it, or does it vary by organization?",
+      "rank": 3,
+      "top_score": 0.776,
+      "retrieved": [
+        "nist_csf_2_0.pdf p7",
+        "nist_csf_2_0.pdf p7",
+        "nist_csf_2_0.pdf p5",
+        "nist_csf_2_0.pdf p5",
+        "nist_csf_2_0.pdf p5"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "single_doc",
+      "question": "Why does using third-party data or software make AI risk harder to measure?",
+      "rank": 1,
+      "top_score": 0.835,
+      "retrieved": [
+        "nist_ai_rmf_1_0.pdf p10",
+        "nist_ai_rmf_1_0.pdf p10",
+        "nist_ai_rmf_1_0.pdf p10",
+        "nist_genai_profile.pdf p16",
+        "nist_ai_rmf_1_0.pdf p43"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "single_doc",
+      "question": "What does the AI RMF recommend for risks that are new or still developing?",
+      "rank": null,
+      "top_score": 0.789,
+      "retrieved": [
+        "nist_genai_profile.pdf p5",
+        "nist_ai_rmf_1_0.pdf p6",
+        "nist_genai_profile.pdf p6",
+        "nist_genai_profile.pdf p5",
+        "nist_ai_rmf_1_0.pdf p38"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "single_doc",
+      "question": "If an AI risk is hard to measure, can we conclude the system is high risk or low risk?",
+      "rank": 1,
+      "top_score": 0.803,
+      "retrieved": [
+        "nist_ai_rmf_1_0.pdf p10",
+        "nist_ai_rmf_1_0.pdf p19",
+        "nist_ai_rmf_1_0.pdf p13",
+        "nist_ai_rmf_1_0.pdf p10",
+        "nist_ai_rmf_1_0.pdf p9"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "single_doc",
+      "question": "Which generative AI risk covers confidently stated content that is actually false?",
+      "rank": 5,
+      "top_score": 0.764,
+      "retrieved": [
+        "nist_genai_profile.pdf p14",
+        "nist_genai_profile.pdf p60",
+        "nist_genai_profile.pdf p14",
+        "nist_genai_profile.pdf p44",
+        "nist_genai_profile.pdf p10"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "single_doc",
+      "question": "How does the Generative AI Profile describe the data privacy risk?",
+      "rank": null,
+      "top_score": 0.783,
+      "retrieved": [
+        "nist_genai_profile.pdf p14",
+        "nist_genai_profile.pdf p39",
+        "nist_genai_profile.pdf p11",
+        "nist_genai_profile.pdf p34",
+        "nist_genai_profile.pdf p1"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "single_doc",
+      "question": "Which generative AI risk relates to the computing power needed to train and run models?",
+      "rank": null,
+      "top_score": 0.79,
+      "retrieved": [
+        "nist_ai_rmf_1_0.pdf p44",
+        "nist_genai_profile.pdf p14",
+        "nist_genai_profile.pdf p5",
+        "nist_genai_profile.pdf p5",
+        "nist_ai_rmf_1_0.pdf p43"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "single_doc",
+      "question": "How quickly must an Acme employee report a conflict of interest, and to whom?",
+      "rank": 2,
+      "top_score": 0.817,
+      "retrieved": [
+        "acme_employee_handbook.pdf p2",
+        "acme_employee_handbook.pdf p3",
+        "acme_employee_handbook.pdf p2",
+        "acme_employee_handbook.pdf p9",
+        "acme_employee_handbook.pdf p7"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "single_doc",
+      "question": "Can an Acme employee accept a small gift card from a business contact?",
+      "rank": 4,
+      "top_score": 0.731,
+      "retrieved": [
+        "acme_employee_handbook.pdf p5",
+        "acme_employee_handbook.pdf p4",
+        "acme_employee_handbook.pdf p8",
+        "acme_employee_handbook.pdf p3",
+        "acme_employee_handbook.pdf p5"
+      ]
+    },
+    {
+      "id": 14,
+      "type": "single_doc",
+      "question": "What must an employee do after receiving a non-government gift worth between $76 and $250?",
+      "rank": 1,
+      "top_score": 0.744,
+      "retrieved": [
+        "acme_employee_handbook.pdf p3",
+        "acme_employee_handbook.pdf p4",
+        "acme_employee_handbook.pdf p4",
+        "acme_employee_handbook.pdf p3",
+        "acme_employee_handbook.pdf p5"
+      ]
+    },
+    {
+      "id": 15,
+      "type": "single_doc",
+      "question": "Where can I get the CSF 2.0 Core in a machine-readable format?",
+      "rank": 1,
+      "top_score": 0.796,
+      "retrieved": [
+        "nist_csf_overview_guide.pdf p3",
+        "nist_csf_2_0.pdf p20",
+        "nist_csf_2_0.pdf p2",
+        "nist_csf_overview_guide.pdf p3",
+        "nist_csf_overview_guide.pdf p3"
+      ]
+    },
+    {
+      "id": 16,
+      "type": "single_doc",
+      "question": "What are the CSF 2.0 Implementation Examples?",
+      "rank": 1,
+      "top_score": 0.784,
+      "retrieved": [
+        "nist_csf_overview_guide.pdf p3",
+        "nist_csf_2_0.pdf p20",
+        "nist_csf_2_0.pdf p2",
+        "nist_csf_2_0.pdf p7",
+        "nist_csf_2_0.pdf p5"
+      ]
+    },
+    {
+      "id": 17,
+      "type": "multi_doc",
+      "question": "How do CSF 2.0 and the AI RMF each deal with an organization's reliance on outside suppliers or third parties?",
+      "rank": null,
+      "top_score": 0.706,
+      "retrieved": [
+        "nist_csf_2_0.pdf p19",
+        "nist_ai_rmf_1_0.pdf p39",
+        "nist_genai_profile.pdf p5",
+        "nist_ai_rmf_1_0.pdf p7",
+        "nist_ai_rmf_1_0.pdf p7"
+      ]
+    },
+    {
+      "id": 18,
+      "type": "multi_doc",
+      "question": "How can generative AI make cybersecurity risk worse, and how does CSF 2.0 say organizations should handle ever-changing cyber risk?",
+      "rank": null,
+      "top_score": 0.768,
+      "retrieved": [
+        "nist_ai_rmf_1_0.pdf p44",
+        "nist_csf_2_0.pdf p19",
+        "nist_genai_profile.pdf p5",
+        "nist_genai_profile.pdf p14",
+        "nist_csf_2_0.pdf p19"
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "id": 19,
+      "question": "What is a good recipe for chocolate cake?",
+      "top_score": 0.409
+    },
+    {
+      "id": 20,
+      "question": "What does the CSF say about quantum-safe encryption algorithms?",
+      "top_score": 0.681
+    },
+    {
+      "id": 21,
+      "question": "What is the penalty for filing income tax returns late in India?",
+      "top_score": 0.575
+    }
+  ]
+}

@@ -1,11 +1,12 @@
+import os
 import sys
 from pathlib import Path
 
 from app.extract import extract_pages
 
-CHUNK_WORDS = 250     # roughly 300-350 tokens per chunk
-OVERLAP_WORDS = 50    # words shared between neighbouring chunks
-MIN_WORDS = 15        # skip chunks too short to be useful
+CHUNK_WORDS = int(os.getenv("CHUNK_WORDS", "160"))
+OVERLAP_WORDS = int(os.getenv("OVERLAP_WORDS", "40"))
+MIN_WORDS = 15        # skip chunks too short to be useful      # skip chunks too short to be useful
 
 
 def chunk_text(text, chunk_words=CHUNK_WORDS, overlap_words=OVERLAP_WORDS):

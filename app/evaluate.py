@@ -1,10 +1,11 @@
 import json
+import os
 from pathlib import Path
 
 from app.retrieve import search
 
 QUESTIONS_FILE = Path("eval/questions.json")
-RESULTS_FILE = Path("eval/retrieval_results.json")
+RESULTS_FILE = Path(f"eval/results_{os.getenv('RUN_NAME', 'latest')}.json")
 K_VALUES = (1, 3, 5)
 MAX_K = max(K_VALUES)
 
