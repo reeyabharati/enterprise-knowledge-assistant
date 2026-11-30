@@ -1,0 +1,412 @@
+[
+  {
+    "id": 1,
+    "type": "single_doc",
+    "question": "What kinds of organizations is CSF 2.0 meant for, and does their maturity level matter?",
+    "evidence": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "phrase": "organizations of all sizes and sectors"
+      }
+    ],
+    "reference_answer": "Organizations of all sizes and sectors (industry, government, academia, nonprofit), regardless of how mature or technically sophisticated their cybersecurity programs are.",
+    "expected": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "pages": [
+          5,
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "type": "single_doc",
+    "question": "What two topics get more emphasis in CSF 2.0 than in earlier versions?",
+    "evidence": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "phrase": "highlight the importance of governance and supply chains"
+      }
+    ],
+    "reference_answer": "Governance and supply chains.",
+    "expected": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "type": "single_doc",
+    "question": "Why would an organization build current and target profiles?",
+    "evidence": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "phrase": "compare where they are versus where they want or need to be"
+      }
+    ],
+    "reference_answer": "To compare where it is now with where it wants or needs to be, so it can implement and assess security controls more quickly.",
+    "expected": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "type": "single_doc",
+    "question": "What are the Quick Start Guides for, and who are they meant to help in particular?",
+    "evidence": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "phrase": "readily accessible by smaller organizations"
+      }
+    ],
+    "reference_answer": "They suggest initial ways to use the CSF and are designed to make it accessible to smaller organizations as well as larger ones.",
+    "expected": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "type": "single_doc",
+    "question": "Does the CSF give one fixed way to implement it, or does it vary by organization?",
+    "evidence": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "phrase": "the csf does not embrace"
+      }
+    ],
+    "reference_answer": "It is not one-size-fits-all; implementation varies with each organization's risks, risk appetite, mission and objectives.",
+    "expected": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "type": "single_doc",
+    "question": "Why does using third-party data or software make AI risk harder to measure?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "can accelerate research and development"
+      }
+    ],
+    "reference_answer": "Third-party data and systems speed up development but complicate risk measurement: risk can come from the components themselves and from how they are used, the developer's and deployer's risk metrics may not align, and the developer may not be transparent about its methods.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "type": "single_doc",
+    "question": "What does the AI RMF recommend for risks that are new or still developing?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "identifying and tracking emergent risks"
+      }
+    ],
+    "reference_answer": "Organizations should identify and track emergent risks and consider techniques for measuring them.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "type": "single_doc",
+    "question": "If an AI risk is hard to measure, can we conclude the system is high risk or low risk?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "does not imply that an ai system necessarily poses"
+      }
+    ],
+    "reference_answer": "No. Being unable to measure AI risks well does not imply that the system poses either a high or a low risk.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "type": "single_doc",
+    "question": "Which generative AI risk covers confidently stated content that is actually false?",
+    "evidence": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "erroneous or false content"
+      }
+    ],
+    "reference_answer": "Confabulation, also called hallucination or fabrication, where users may be misled or deceived by confidently stated but false content.",
+    "expected": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          8,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "type": "single_doc",
+    "question": "How does the Generative AI Profile describe the data privacy risk?",
+    "evidence": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "de-anonymization of biometric"
+      }
+    ],
+    "reference_answer": "Leakage and unauthorized use, disclosure or de-anonymization of biometric, health, location or other personally identifiable or sensitive information.",
+    "expected": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "type": "single_doc",
+    "question": "Which generative AI risk relates to the computing power needed to train and run models?",
+    "evidence": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "high compute resource utilization"
+      }
+    ],
+    "reference_answer": "Environmental Impacts, caused by high compute resource use in training or operating models, which can adversely affect ecosystems.",
+    "expected": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "type": "single_doc",
+    "question": "How quickly must an Acme employee report a conflict of interest, and to whom?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "within ten (10) business days of becoming aware"
+      }
+    ],
+    "reference_answer": "In writing to their manager and the Ethics & Compliance Office within ten business days of becoming aware of it.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "type": "single_doc",
+    "question": "Can an Acme employee accept a small gift card from a business contact?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "cash and cash equivalents (gift cards"
+      }
+    ],
+    "reference_answer": "No. Cash and cash equivalents such as gift cards are never acceptable, in either direction, regardless of value.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "type": "single_doc",
+    "question": "What must an employee do after receiving a non-government gift worth between $76 and $250?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "log in the gifts register"
+      }
+    ],
+    "reference_answer": "Disclose it to their manager and log it in the Gifts Register within 10 business days.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "type": "single_doc",
+    "question": "Where can I get the CSF 2.0 Core in a machine-readable format?",
+    "evidence": [
+      {
+        "source": "nist_csf_overview_guide.pdf",
+        "phrase": "human and machine-readable versions of the core"
+      }
+    ],
+    "reference_answer": "The CSF 2.0 Reference Tool provides human and machine-readable versions of the Core, in JSON and Excel.",
+    "expected": [
+      {
+        "source": "nist_csf_overview_guide.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "type": "single_doc",
+    "question": "What are the CSF 2.0 Implementation Examples?",
+    "evidence": [
+      {
+        "source": "nist_csf_overview_guide.pdf",
+        "phrase": "notional examples of concise, action-oriented steps"
+      }
+    ],
+    "reference_answer": "Notional examples of concise, action-oriented steps that help achieve the outcomes of the CSF 2.0 Subcategories, in addition to the Informative References.",
+    "expected": [
+      {
+        "source": "nist_csf_overview_guide.pdf",
+        "pages": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "type": "multi_doc",
+    "question": "How do CSF 2.0 and the AI RMF each deal with an organization's reliance on outside suppliers or third parties?",
+    "evidence": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "phrase": "highlight the importance of governance and supply chains"
+      },
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "can accelerate research and development"
+      }
+    ],
+    "reference_answer": "CSF 2.0 gives added emphasis to supply chains (with governance). The AI RMF notes that third-party data, software and hardware can speed development but complicate risk measurement.",
+    "expected": [
+      {
+        "source": "nist_csf_2_0.pdf",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "type": "multi_doc",
+    "question": "How can generative AI make cybersecurity risk worse, and how does CSF 2.0 say organizations should handle ever-changing cyber risk?",
+    "evidence": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "automated discovery and exploitation of vulnerabilities"
+      },
+      {
+        "source": "nist_csf_2_0.pdf",
+        "phrase": "managing those risks must be a continuous process"
+      }
+    ],
+    "reference_answer": "Generative AI lowers barriers for offensive cyber capabilities, including automated discovery and exploitation of vulnerabilities, hacking, malware and phishing. CSF 2.0 says cybersecurity risks keep expanding, so managing them must be a continuous process.",
+    "expected": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "source": "nist_csf_2_0.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "type": "unanswerable",
+    "question": "What is a good recipe for chocolate cake?",
+    "absent_terms": [
+      "chocolate",
+      "recipe"
+    ],
+    "reference_answer": "Not in the documents."
+  },
+  {
+    "id": 20,
+    "type": "unanswerable",
+    "question": "What does the CSF say about quantum-safe encryption algorithms?",
+    "absent_terms": [
+      "quantum"
+    ],
+    "reference_answer": "Not in the documents."
+  },
+  {
+    "id": 21,
+    "type": "unanswerable",
+    "question": "What is the penalty for filing income tax returns late in India?",
+    "absent_terms": [
+      "income tax"
+    ],
+    "reference_answer": "Not in the documents."
+  }
+]
