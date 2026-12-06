@@ -78,12 +78,13 @@ def answer_question(question, k=TOP_K):
     user_message = f"Context passages:\n\n{context}\n\nQuestion: {question}"
 
     answer = call_llm(SYSTEM_PROMPT, user_message)
+    refused = answer.strip().lower().startswith("i couldn't find")
 
-    sources = [
+    sources = [] if refused else [
         {"n": i, "source": c["source"], "page": c["page"], "score": round(c["score"], 3)}
         for i, c in enumerate(chunks, start=1)
     ]
-    return {"question": question, "answer": answer, "sources": sources}
+    return {"question": question, "answer": answer, "sources": sources, "refused": refused}
 
 
 if __name__ == "__main__":
