@@ -1,7 +1,16 @@
+import re
 import sys
+import unicodedata
 from pathlib import Path
 
 import pymupdf
+
+
+def clean_text(text):
+    """Fix ligatures and line-break hyphenation that hurt embeddings."""
+    text = unicodedata.normalize("NFKC", text)      # fi/ff/ffi ligatures -> plain letters
+    text = re.sub(r"(\w)-\n(\w)", r"\1\2", text)    # re-\nsilient -> resilient
+    return text.strip()
 
 
 def extract_pages(pdf_path):
@@ -10,7 +19,7 @@ def extract_pages(pdf_path):
     pages = []
     with pymupdf.open(pdf_path) as doc:
         for page_number, page in enumerate(doc, start=1):
-            text = page.get_text().strip()
+            text = clean_text(page.get_text())
             if text:
                 pages.append({
                     "source": pdf_path.name,
