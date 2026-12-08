@@ -408,5 +408,472 @@
       "income tax"
     ],
     "reference_answer": "Not in the documents."
+  },
+  {
+    "id": 22,
+    "type": "single_doc",
+    "question": "How does the AI RMF distinguish between the security and the resilience of an AI system?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "to return to normal function after an unexpected adverse event"
+      }
+    ],
+    "reference_answer": "Resilience is the ability to return to normal function after an unexpected adverse event. Security includes resilience but also covers protocols to avoid, protect against, respond to, or recover from attacks.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "type": "single_doc",
+    "question": "Which security concerns does the AI RMF name as common for AI systems?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "adversarial examples, data poisoning"
+      }
+    ],
+    "reference_answer": "Adversarial examples, data poisoning, and the exfiltration of models, training data or other intellectual property through AI system endpoints.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "type": "single_doc",
+    "question": "What does transparency mean in the AI RMF's description of trustworthy AI?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "the extent to which information about an ai system and its outputs is available to individuals"
+      }
+    ],
+    "reference_answer": "The extent to which information about an AI system and its outputs is available to the individuals interacting with it.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "type": "single_doc",
+    "question": "Besides early planning, what practical approaches does the AI RMF mention for AI safety?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "rigorous simulation and in-domain testing"
+      }
+    ],
+    "reference_answer": "Rigorous simulation and in-domain testing, real-time monitoring, and the ability to shut down, modify or have human intervention in systems that deviate from expected behavior.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "type": "single_doc",
+    "question": "Which other fields should AI safety risk management take cues from?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "transportation and healthcare"
+      }
+    ],
+    "reference_answer": "Fields such as transportation and healthcare, aligning with existing sector- or application-specific guidelines or standards.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "type": "single_doc",
+    "question": "Why does the AI RMF say transparency matters when an AI system produces wrong or harmful outputs?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "necessary for actionable redress"
+      }
+    ],
+    "reference_answer": "Transparency is often necessary for actionable redress related to AI system outputs that are incorrect or lead to negative impacts.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "type": "single_doc",
+    "question": "What does the Generative AI Profile say about intellectual property as a risk?",
+    "evidence": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "eased exposure of trade secrets"
+      }
+    ],
+    "reference_answer": "It covers eased production or replication of copyrighted, trademarked or licensed content without authorization, eased exposure of trade secrets, and plagiarism or illegal replication.",
+    "expected": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "type": "single_doc",
+    "question": "Which generative AI risk is about plugging in outside components whose origin can't be traced?",
+    "evidence": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "non-transparent or untraceable integration of upstream third-party components"
+      }
+    ],
+    "reference_answer": "Value Chain and Component Integration, which covers non-transparent or untraceable integration of upstream third-party components and improper supplier vetting.",
+    "expected": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "type": "single_doc",
+    "question": "What did recent research find about how much LLMs help with planning biological attacks?",
+    "evidence": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "provided minimal assistance beyond traditional search engine queries"
+      }
+    ],
+    "reference_answer": "LLM outputs provided minimal assistance beyond traditional search engine queries, suggesting state-of-the-art LLMs at the time did not substantially increase the operational likelihood of such an attack.",
+    "expected": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "type": "single_doc",
+    "question": "What are biological design tools, and why does the profile single them out?",
+    "evidence": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "highly specialized ai systems trained on"
+      }
+    ],
+    "reference_answer": "They are highly specialized AI systems trained on scientific data that aid chemical and biological design, and they may augment design capabilities beyond what text-based LLMs provide, so their potential for harm needs assessing.",
+    "expected": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "type": "single_doc",
+    "question": "How can generative AI affect an organization's exposure to targeted cyberattacks?",
+    "evidence": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "increased attack surface for targeted cyberattacks"
+      }
+    ],
+    "reference_answer": "It can increase the attack surface for targeted cyberattacks, which may compromise a system's availability or the confidentiality or integrity of training data, code or model weights.",
+    "expected": [
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "type": "single_doc",
+    "question": "How often does Acme audit its Gifts Register?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "the register is audited quarterly"
+      }
+    ],
+    "reference_answer": "Quarterly.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "type": "single_doc",
+    "question": "What details must be written down when logging a gift or hospitality at Acme?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "entries must include the date, parties involved"
+      }
+    ],
+    "reference_answer": "The date, parties involved, description, estimated value and business justification.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "type": "single_doc",
+    "question": "Which anti-corruption laws does Acme say it complies with?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "foreign corrupt practices act (fcpa), the uk bribery act 2010"
+      }
+    ],
+    "reference_answer": "The U.S. Foreign Corrupt Practices Act (FCPA), the UK Bribery Act 2010, and all applicable anti-corruption laws worldwide.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "type": "single_doc",
+    "question": "Who counts as a government official under Acme's policy?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "includes employees of state-owned enterprises"
+      }
+    ],
+    "reference_answer": "The term is interpreted broadly and includes employees of state-owned enterprises, political parties, candidates for office, and their immediate family members.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "type": "single_doc",
+    "question": "Can an Acme employee use an outside consultant to do something that Acme itself could not do directly?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "to do indirectly what acme would not do directly"
+      }
+    ],
+    "reference_answer": "No. Using third parties such as agents, consultants or distributors to do indirectly what Acme would not do directly is prohibited conduct.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "type": "single_doc",
+    "question": "Which employment activities does Acme's equal opportunity policy cover?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "applies to all employment practices, including recruiting, hiring"
+      }
+    ],
+    "reference_answer": "All employment practices, including recruiting, hiring, training, promotion, compensation, benefits, discipline and termination.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "type": "single_doc",
+    "question": "Does Acme's anti-harassment policy apply when employees are traveling or working remotely?",
+    "evidence": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "phrase": "whether in the office, at remote worksites, during business travel"
+      }
+    ],
+    "reference_answer": "Yes. It applies in the office, at remote worksites, during business travel, at company-sponsored events and on digital platforms.",
+    "expected": [
+      {
+        "source": "acme_employee_handbook.pdf",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "type": "multi_doc",
+    "question": "How do the AI RMF and the Generative AI Profile each treat the use of third-party components or data?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "can accelerate research and development"
+      },
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "non-transparent or untraceable integration of upstream third-party components"
+      }
+    ],
+    "reference_answer": "The AI RMF says third-party data and systems speed development but complicate risk measurement. The Generative AI Profile lists value chain and component integration as a risk, covering untraceable third-party components and improper supplier vetting.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          10
+        ]
+      },
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "type": "multi_doc",
+    "question": "Which security concerns does the AI RMF raise, and what extra cyber exposure does the Generative AI Profile add?",
+    "evidence": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "phrase": "adversarial examples, data poisoning"
+      },
+      {
+        "source": "nist_genai_profile.pdf",
+        "phrase": "increased attack surface for targeted cyberattacks"
+      }
+    ],
+    "reference_answer": "The AI RMF names adversarial examples, data poisoning and exfiltration of models or data. The Generative AI Profile adds an increased attack surface for targeted cyberattacks.",
+    "expected": [
+      {
+        "source": "nist_ai_rmf_1_0.pdf",
+        "pages": [
+          20
+        ]
+      },
+      {
+        "source": "nist_genai_profile.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "type": "unanswerable",
+    "question": "What fine does the AI RMF set for each violation by a company that deploys a biased AI system?",
+    "absent_terms": [
+      "per violation"
+    ],
+    "reference_answer": "Not in the documents."
+  },
+  {
+    "id": 43,
+    "type": "unanswerable",
+    "question": "Which specific encryption algorithm must be used to protect AI model weights?",
+    "absent_terms": [
+      "aes-256"
+    ],
+    "reference_answer": "Not in the documents."
+  },
+  {
+    "id": 44,
+    "type": "unanswerable",
+    "question": "What compute threshold does the Generative AI Profile use to classify a model as high risk?",
+    "absent_terms": [
+      "flops",
+      "10^26"
+    ],
+    "reference_answer": "Not in the documents."
+  },
+  {
+    "id": 45,
+    "type": "unanswerable",
+    "question": "How many unused vacation days can an Acme employee carry over to the next year?",
+    "absent_terms": [
+      "carry over",
+      "carryover"
+    ],
+    "reference_answer": "Not in the documents."
+  },
+  {
+    "id": 46,
+    "type": "unanswerable",
+    "question": "What is Acme's stock option vesting schedule for new employees?",
+    "absent_terms": [
+      "vesting"
+    ],
+    "reference_answer": "Not in the documents."
   }
 ]
