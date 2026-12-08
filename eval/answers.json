@@ -1,0 +1,922 @@
+{
+  "2": {
+    "id": 2,
+    "type": "single_doc",
+    "question": "What two topics get more emphasis in CSF 2.0 than in earlier versions?",
+    "reference_answer": "Governance and supply chains.",
+    "answer": "Based on the provided documents, CSF 2.0 contains new features that highlight the importance of **governance** and **supply chains** [2].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_csf_overview_guide.pdf",
+        "page": 3,
+        "score": 0.728
+      },
+      {
+        "n": 2,
+        "source": "nist_csf_2_0.pdf",
+        "page": 5,
+        "score": 0.703
+      },
+      {
+        "n": 3,
+        "source": "nist_csf_2_0.pdf",
+        "page": 5,
+        "score": 0.653
+      },
+      {
+        "n": 4,
+        "source": "nist_csf_2_0.pdf",
+        "page": 2,
+        "score": 0.672
+      },
+      {
+        "n": 5,
+        "source": "nist_csf_overview_guide.pdf",
+        "page": 2,
+        "score": 0.688
+      }
+    ]
+  },
+  "28": {
+    "id": 28,
+    "type": "single_doc",
+    "question": "What does the Generative AI Profile say about intellectual property as a risk?",
+    "reference_answer": "It covers eased production or replication of copyrighted, trademarked or licensed content without authorization, eased exposure of trade secrets, and plagiarism or illegal replication.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "36": {
+    "id": 36,
+    "type": "single_doc",
+    "question": "Who counts as a government official under Acme's policy?",
+    "reference_answer": "The term is interpreted broadly and includes employees of state-owned enterprises, political parties, candidates for office, and their immediate family members.",
+    "answer": "Under Acme's policy, a \"government official\" is interpreted broadly and includes:\n* Employees of state-owned enterprises [1, 3]\n* Political parties [1, 3]\n* Candidates for office [1, 3]\n* Immediate family members of the above [1, 3]",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.735
+      },
+      {
+        "n": 2,
+        "source": "acme_employee_handbook.pdf",
+        "page": 2,
+        "score": 0.683
+      },
+      {
+        "n": 3,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.716
+      },
+      {
+        "n": 4,
+        "source": "acme_employee_handbook.pdf",
+        "page": 1,
+        "score": 0.655
+      },
+      {
+        "n": 5,
+        "source": "acme_employee_handbook.pdf",
+        "page": 10,
+        "score": 0.628
+      }
+    ]
+  },
+  "1": {
+    "id": 1,
+    "type": "single_doc",
+    "question": "What kinds of organizations is CSF 2.0 meant for, and does their maturity level matter?",
+    "reference_answer": "Organizations of all sizes and sectors (industry, government, academia, nonprofit), regardless of how mature or technically sophisticated their cybersecurity programs are.",
+    "answer": "The CSF 2.0 is designed for organizations of all sizes and sectors, including industry, government, academia, and nonprofits [1, 3]. An organization's maturity level and technical sophistication do not matter; the framework is useful regardless of these factors [1, 3].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_csf_2_0.pdf",
+        "page": 5,
+        "score": 0.726
+      },
+      {
+        "n": 2,
+        "source": "nist_csf_2_0.pdf",
+        "page": 2,
+        "score": 0.722
+      },
+      {
+        "n": 3,
+        "source": "nist_csf_2_0.pdf",
+        "page": 7,
+        "score": 0.702
+      },
+      {
+        "n": 4,
+        "source": "nist_csf_overview_guide.pdf",
+        "page": 2,
+        "score": 0.687
+      },
+      {
+        "n": 5,
+        "source": "nist_csf_overview_guide.pdf",
+        "page": 2,
+        "score": 0.724
+      }
+    ]
+  },
+  "24": {
+    "id": 24,
+    "type": "single_doc",
+    "question": "What does transparency mean in the AI RMF's description of trustworthy AI?",
+    "reference_answer": "The extent to which information about an AI system and its outputs is available to the individuals interacting with it.",
+    "answer": "In the context of trustworthy AI, transparency reflects the extent to which information about an AI system and its outputs is available to individuals who interact with the system, regardless of whether they are aware of doing so [4]. Meaningful transparency provides access to appropriate levels of information tailored to the role or knowledge of AI actors, individuals interacting with or using the system, and the stage of the AI lifecycle [4]. Additionally, transparency helps answer the question of \"what happened\" in the system and supports, as well as is supported by, explainability and interpretability [3].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 17,
+        "score": 0.755
+      },
+      {
+        "n": 2,
+        "source": "nist_genai_profile.pdf",
+        "page": 16,
+        "score": 0.69
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 22,
+        "score": 0.751
+      },
+      {
+        "n": 4,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 20,
+        "score": 0.774
+      },
+      {
+        "n": 5,
+        "source": "nist_genai_profile.pdf",
+        "page": 6,
+        "score": 0.67
+      }
+    ]
+  },
+  "38": {
+    "id": 38,
+    "type": "single_doc",
+    "question": "Which employment activities does Acme's equal opportunity policy cover?",
+    "reference_answer": "All employment practices, including recruiting, hiring, training, promotion, compensation, benefits, discipline and termination.",
+    "answer": "Acme's equal employment opportunity policy applies to all employment practices, including recruiting, hiring, training, promotion, compensation, benefits, discipline, and termination [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.754
+      },
+      {
+        "n": 2,
+        "source": "acme_employee_handbook.pdf",
+        "page": 1,
+        "score": 0.692
+      },
+      {
+        "n": 3,
+        "source": "acme_employee_handbook.pdf",
+        "page": 2,
+        "score": 0.709
+      },
+      {
+        "n": 4,
+        "source": "acme_employee_handbook.pdf",
+        "page": 10,
+        "score": 0.689
+      },
+      {
+        "n": 5,
+        "source": "acme_employee_handbook.pdf",
+        "page": 10,
+        "score": 0.643
+      }
+    ]
+  },
+  "15": {
+    "id": 15,
+    "type": "single_doc",
+    "question": "Where can I get the CSF 2.0 Core in a machine-readable format?",
+    "reference_answer": "The CSF 2.0 Reference Tool provides human and machine-readable versions of the Core, in JSON and Excel.",
+    "answer": "You can access machine-readable versions of the CSF 2.0 Core through the CSF 2.0 Reference Tool [1, 2].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_csf_overview_guide.pdf",
+        "page": 3,
+        "score": 0.797
+      },
+      {
+        "n": 2,
+        "source": "nist_csf_2_0.pdf",
+        "page": 20,
+        "score": 0.73
+      },
+      {
+        "n": 3,
+        "source": "nist_csf_overview_guide.pdf",
+        "page": 3,
+        "score": 0.744
+      },
+      {
+        "n": 4,
+        "source": "nist_csf_2_0.pdf",
+        "page": 20,
+        "score": 0.731
+      },
+      {
+        "n": 5,
+        "source": "nist_csf_2_0.pdf",
+        "page": 14,
+        "score": 0.646
+      }
+    ]
+  },
+  "13": {
+    "id": 13,
+    "type": "single_doc",
+    "question": "Can an Acme employee accept a small gift card from a business contact?",
+    "reference_answer": "No. Cash and cash equivalents such as gift cards are never acceptable, in either direction, regardless of value.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "8": {
+    "id": 8,
+    "type": "single_doc",
+    "question": "If an AI risk is hard to measure, can we conclude the system is high risk or low risk?",
+    "reference_answer": "No. Being unable to measure AI risks well does not imply that the system poses either a high or a low risk.",
+    "answer": "No, the inability to appropriately measure AI risks does not imply that an AI system necessarily poses either a high or low risk [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 10,
+        "score": 0.762
+      },
+      {
+        "n": 2,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 13,
+        "score": 0.713
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 10,
+        "score": 0.755
+      },
+      {
+        "n": 4,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 6,
+        "score": 0.706
+      },
+      {
+        "n": 5,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 35,
+        "score": 0.725
+      }
+    ]
+  },
+  "45": {
+    "id": 45,
+    "type": "unanswerable",
+    "question": "How many unused vacation days can an Acme employee carry over to the next year?",
+    "reference_answer": "Not in the documents.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "43": {
+    "id": 43,
+    "type": "unanswerable",
+    "question": "Which specific encryption algorithm must be used to protect AI model weights?",
+    "reference_answer": "Not in the documents.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "35": {
+    "id": 35,
+    "type": "single_doc",
+    "question": "Which anti-corruption laws does Acme say it complies with?",
+    "reference_answer": "The U.S. Foreign Corrupt Practices Act (FCPA), the UK Bribery Act 2010, and all applicable anti-corruption laws worldwide.",
+    "answer": "Acme complies with the U.S. Foreign Corrupt Practices Act (FCPA), the UK Bribery Act 2010, and all applicable anti-corruption laws worldwide [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.784
+      },
+      {
+        "n": 2,
+        "source": "acme_employee_handbook.pdf",
+        "page": 1,
+        "score": 0.683
+      },
+      {
+        "n": 3,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.642
+      },
+      {
+        "n": 4,
+        "source": "acme_employee_handbook.pdf",
+        "page": 8,
+        "score": 0.668
+      },
+      {
+        "n": 5,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.682
+      }
+    ]
+  },
+  "22": {
+    "id": 22,
+    "type": "single_doc",
+    "question": "How does the AI RMF distinguish between the security and the resilience of an AI system?",
+    "reference_answer": "Resilience is the ability to return to normal function after an unexpected adverse event. Security includes resilience but also covers protocols to avoid, protect against, respond to, or recover from attacks.",
+    "answer": "Security and resilience are related yet distinct characteristics [1, 3]. \n\nThe distinctions provided are:\n* **Resilience** is defined as the ability to return to normal function after an unexpected adverse event [1, 3]. It relates to robustness, goes beyond data provenance to encompass unexpected or adversarial use (or abuse/misuse) of the model or data [1], and allows systems to withstand unexpected changes or events, maintain functions and structure in the face of internal and external change, and degrade safely and gracefully when necessary [3].\n* **Security** includes resilience but also encompasses protocols to avoid, protect against, respond to, or recover from attacks [1, 3]. Secure AI systems are able to maintain confidentiality, integrity, and availability through protection mechanisms that prevent unauthorized access and use [3].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 20,
+        "score": 0.761
+      },
+      {
+        "n": 2,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 35,
+        "score": 0.737
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 20,
+        "score": 0.786
+      },
+      {
+        "n": 4,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 13,
+        "score": 0.741
+      },
+      {
+        "n": 5,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 13,
+        "score": 0.749
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "type": "single_doc",
+    "question": "Why does using third-party data or software make AI risk harder to measure?",
+    "reference_answer": "Third-party data and systems speed up development but complicate risk measurement: risk can come from the components themselves and from how they are used, the developer's and deployer's risk metrics may not align, and the developer may not be transparent about its methods.",
+    "answer": "Using third-party data, software, or hardware can complicate AI risk measurement for several reasons:\n\n* Risk can emerge both from the third-party data, software, or hardware itself and from how it is actually used [1, 2].\n* The risk metrics or methodologies used by the organization developing the AI system may not align with those used by the organization that is deploying or operating the system [1].\n* The organization that developed the AI system may lack transparency regarding the risk metrics or methodologies it used [1].\n* Customers might use or integrate third-party data or systems into AI products or services without sufficient internal governance structures and technical safeguards [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 10,
+        "score": 0.81
+      },
+      {
+        "n": 2,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 10,
+        "score": 0.807
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 29,
+        "score": 0.726
+      },
+      {
+        "n": 4,
+        "source": "nist_genai_profile.pdf",
+        "page": 30,
+        "score": 0.692
+      },
+      {
+        "n": 5,
+        "source": "nist_genai_profile.pdf",
+        "page": 52,
+        "score": 0.721
+      }
+    ]
+  },
+  "7": {
+    "id": 7,
+    "type": "single_doc",
+    "question": "What does the AI RMF recommend for risks that are new or still developing?",
+    "reference_answer": "Organizations should identify and track emergent risks and consider techniques for measuring them.",
+    "answer": "Based on the provided documents, the AI RMF is designed to address new risks as they emerge, a flexibility that is particularly important where impacts are not easily foreseeable and applications are evolving [3].",
+    "refused": false,
+    "cited_expected": false,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 13,
+        "score": 0.771
+      },
+      {
+        "n": 2,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 47,
+        "score": 0.79
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 9,
+        "score": 0.757
+      },
+      {
+        "n": 4,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 8,
+        "score": 0.782
+      },
+      {
+        "n": 5,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 47,
+        "score": 0.795
+      }
+    ]
+  },
+  "12": {
+    "id": 12,
+    "type": "single_doc",
+    "question": "How quickly must an Acme employee report a conflict of interest, and to whom?",
+    "reference_answer": "In writing to their manager and the Ethics & Compliance Office within ten business days of becoming aware of it.",
+    "answer": "Employees must disclose any actual or potential conflict of interest in writing to their manager and the Ethics & Compliance Office within ten (10) business days of becoming aware of it [2].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "acme_employee_handbook.pdf",
+        "page": 2,
+        "score": 0.815
+      },
+      {
+        "n": 2,
+        "source": "acme_employee_handbook.pdf",
+        "page": 3,
+        "score": 0.722
+      },
+      {
+        "n": 3,
+        "source": "acme_employee_handbook.pdf",
+        "page": 7,
+        "score": 0.72
+      },
+      {
+        "n": 4,
+        "source": "acme_employee_handbook.pdf",
+        "page": 6,
+        "score": 0.657
+      },
+      {
+        "n": 5,
+        "source": "acme_employee_handbook.pdf",
+        "page": 1,
+        "score": 0.683
+      }
+    ]
+  },
+  "21": {
+    "id": 21,
+    "type": "unanswerable",
+    "question": "What is the penalty for filing income tax returns late in India?",
+    "reference_answer": "Not in the documents.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "16": {
+    "id": 16,
+    "type": "single_doc",
+    "question": "What are the CSF 2.0 Implementation Examples?",
+    "reference_answer": "Notional examples of concise, action-oriented steps that help achieve the outcomes of the CSF 2.0 Subcategories, in addition to the Informative References.",
+    "answer": "The CSF 2.0 Implementation Examples are notional examples of concise, action-oriented steps that help achieve the outcomes of the CSF 2.0 Subcategories, in addition to the guidance provided in Informative References [2]. They illustrate potential ways to achieve each outcome and are available online and updated regularly through the CSF 2.0 website and Reference Tool [2, 4, 5].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_csf_2_0.pdf",
+        "page": 20,
+        "score": 0.752
+      },
+      {
+        "n": 2,
+        "source": "nist_csf_overview_guide.pdf",
+        "page": 3,
+        "score": 0.724
+      },
+      {
+        "n": 3,
+        "source": "nist_csf_2_0.pdf",
+        "page": 20,
+        "score": 0.715
+      },
+      {
+        "n": 4,
+        "source": "nist_csf_2_0.pdf",
+        "page": 6,
+        "score": 0.709
+      },
+      {
+        "n": 5,
+        "source": "nist_csf_2_0.pdf",
+        "page": 5,
+        "score": 0.746
+      }
+    ]
+  },
+  "11": {
+    "id": 11,
+    "type": "single_doc",
+    "question": "Which generative AI risk relates to the computing power needed to train and run models?",
+    "reference_answer": "Environmental Impacts, caused by high compute resource use in training or operating models, which can adversely affect ecosystems.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "44": {
+    "id": 44,
+    "type": "unanswerable",
+    "question": "What compute threshold does the Generative AI Profile use to classify a model as high risk?",
+    "reference_answer": "Not in the documents.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "30": {
+    "id": 30,
+    "type": "single_doc",
+    "question": "What did recent research find about how much LLMs help with planning biological attacks?",
+    "reference_answer": "LLM outputs provided minimal assistance beyond traditional search engine queries, suggesting state-of-the-art LLMs at the time did not substantially increase the operational likelihood of such an attack.",
+    "answer": "Recent research found that LLM outputs regarding biological threat creation and attack planning provided minimal assistance beyond traditional search engine queries [1, 2]. This suggests that state-of-the-art LLMs at the time of those studies do not substantially increase the operational likelihood of such an attack [1, 2].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_genai_profile.pdf",
+        "page": 9,
+        "score": 0.72
+      },
+      {
+        "n": 2,
+        "source": "nist_genai_profile.pdf",
+        "page": 9,
+        "score": 0.74
+      },
+      {
+        "n": 3,
+        "source": "nist_genai_profile.pdf",
+        "page": 9,
+        "score": 0.69
+      },
+      {
+        "n": 4,
+        "source": "nist_genai_profile.pdf",
+        "page": 14,
+        "score": 0.608
+      },
+      {
+        "n": 5,
+        "source": "nist_genai_profile.pdf",
+        "page": 10,
+        "score": 0.665
+      }
+    ]
+  },
+  "10": {
+    "id": 10,
+    "type": "single_doc",
+    "question": "How does the Generative AI Profile describe the data privacy risk?",
+    "reference_answer": "Leakage and unauthorized use, disclosure or de-anonymization of biometric, health, location or other personally identifiable or sensitive information.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "5": {
+    "id": 5,
+    "type": "single_doc",
+    "question": "Does the CSF give one fixed way to implement it, or does it vary by organization?",
+    "reference_answer": "It is not one-size-fits-all; implementation varies with each organization's risks, risk appetite, mission and objectives.",
+    "answer": "The CSF does not embrace a one-size-fits-all approach, and the way organizations implement it will vary [1]. Each organization has common and unique risks, varying risk appetites and tolerances, and specific missions and objectives, meaning their approaches to managing risks and implementing the CSF will differ [1, 3].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_csf_2_0.pdf",
+        "page": 5,
+        "score": 0.741
+      },
+      {
+        "n": 2,
+        "source": "nist_csf_2_0.pdf",
+        "page": 15,
+        "score": 0.702
+      },
+      {
+        "n": 3,
+        "source": "nist_csf_2_0.pdf",
+        "page": 7,
+        "score": 0.751
+      },
+      {
+        "n": 4,
+        "source": "nist_csf_2_0.pdf",
+        "page": 15,
+        "score": 0.704
+      },
+      {
+        "n": 5,
+        "source": "nist_csf_2_0.pdf",
+        "page": 6,
+        "score": 0.701
+      }
+    ]
+  },
+  "29": {
+    "id": 29,
+    "type": "single_doc",
+    "question": "Which generative AI risk is about plugging in outside components whose origin can't be traced?",
+    "reference_answer": "Value Chain and Component Integration, which covers non-transparent or untraceable integration of upstream third-party components and improper supplier vetting.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "37": {
+    "id": 37,
+    "type": "single_doc",
+    "question": "Can an Acme employee use an outside consultant to do something that Acme itself could not do directly?",
+    "reference_answer": "No. Using third parties such as agents, consultants or distributors to do indirectly what Acme would not do directly is prohibited conduct.",
+    "answer": "No. Employees must not use third parties, such as agents, consultants, or distributors, to do indirectly what Acme would not do directly [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.662
+      },
+      {
+        "n": 2,
+        "source": "acme_employee_handbook.pdf",
+        "page": 3,
+        "score": 0.646
+      },
+      {
+        "n": 3,
+        "source": "acme_employee_handbook.pdf",
+        "page": 9,
+        "score": 0.694
+      },
+      {
+        "n": 4,
+        "source": "acme_employee_handbook.pdf",
+        "page": 8,
+        "score": 0.71
+      },
+      {
+        "n": 5,
+        "source": "acme_employee_handbook.pdf",
+        "page": 7,
+        "score": 0.717
+      }
+    ]
+  },
+  "18": {
+    "id": 18,
+    "type": "multi_doc",
+    "question": "How can generative AI make cybersecurity risk worse, and how does CSF 2.0 say organizations should handle ever-changing cyber risk?",
+    "reference_answer": "Generative AI lowers barriers for offensive cyber capabilities, including automated discovery and exploitation of vulnerabilities, hacking, malware and phishing. CSF 2.0 says cybersecurity risks keep expanding, so managing them must be a continuous process.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "41": {
+    "id": 41,
+    "type": "multi_doc",
+    "question": "Which security concerns does the AI RMF raise, and what extra cyber exposure does the Generative AI Profile add?",
+    "reference_answer": "The AI RMF names adversarial examples, data poisoning and exfiltration of models or data. The Generative AI Profile adds an increased attack surface for targeted cyberattacks.",
+    "answer": "Based on the provided documents, the AI RMF notes security concerns related to:\n* The confidentiality, integrity, and availability of the AI system, its training data, and its output data [1].\n* The general security of the underlying software and hardware for AI systems [1].\n* Machine learning attacks and security concerns such as evasion, model extraction, membership inference, and availability [4, 5].\n* The complex attack surface of AI systems and other security abuses enabled by them [4].\n* Risks associated with third-party AI technologies, transfer learning, and off-label use [4].\n\nRegarding the extra cyber exposure added by the Generative AI Profile, the provided passages do not contain this information. \n\nI couldn't find this in the provided documents.",
+    "refused": false,
+    "cited_expected": false,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 13,
+        "score": 0.7
+      },
+      {
+        "n": 2,
+        "source": "nist_genai_profile.pdf",
+        "page": 5,
+        "score": 0.815
+      },
+      {
+        "n": 3,
+        "source": "nist_genai_profile.pdf",
+        "page": 59,
+        "score": 0.708
+      },
+      {
+        "n": 4,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 44,
+        "score": 0.736
+      },
+      {
+        "n": 5,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 44,
+        "score": 0.704
+      }
+    ]
+  },
+  "40": {
+    "id": 40,
+    "type": "multi_doc",
+    "question": "How do the AI RMF and the Generative AI Profile each treat the use of third-party components or data?",
+    "reference_answer": "The AI RMF says third-party data and systems speed development but complicate risk measurement. The Generative AI Profile lists value chain and component integration as a risk, covering untraceable third-party components and improper supplier vetting.",
+    "answer": "Based on the provided documents, the AI RMF and the Generative AI Profile treat the use of third-party components or data in the following ways:\n\n* **AI RMF:** Cross-sectoral profiles under the AI RMF can cover how to govern, map, measure, and manage risks for activities or business processes that are common across sectors, such as the use of third-party acquisitions or cloud-based services [4]. Additionally, the AI RMF notes that third-party entities (which include providers, developers, vendors, and evaluators of data, algorithms, models, and/or systems) are responsible for AI design and development tasks in whole or in part [5]. The technologies acquired from these third-party entities can be complex or opaque, and their risk tolerances may not always align with the deploying or operating organization [5].\n* **Generative AI Profile:** The profile includes specific actions under MAP 4.1 regarding the mapping of AI technology and legal risks of its components—specifically including the use of third-party data or software [3]. Under this action item, organizations are guided to ensure that approaches for mapping these risks are in place, followed, and documented [3].",
+    "refused": false,
+    "cited_expected": false,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_genai_profile.pdf",
+        "page": 5,
+        "score": 0.816
+      },
+      {
+        "n": 2,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 38,
+        "score": 0.785
+      },
+      {
+        "n": 3,
+        "source": "nist_genai_profile.pdf",
+        "page": 30,
+        "score": 0.664
+      },
+      {
+        "n": 4,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 39,
+        "score": 0.771
+      },
+      {
+        "n": 5,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 42,
+        "score": 0.719
+      }
+    ]
+  },
+  "39": {
+    "id": 39,
+    "type": "single_doc",
+    "question": "Does Acme's anti-harassment policy apply when employees are traveling or working remotely?",
+    "reference_answer": "Yes. It applies in the office, at remote worksites, during business travel, at company-sponsored events and on digital platforms.",
+    "answer": "Yes, Acme's anti-harassment policy strictly prohibits harassment whether it occurs in the office, at remote worksites, during business travel, at company-sponsored events, or on digital platforms [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.795
+      },
+      {
+        "n": 2,
+        "source": "acme_employee_handbook.pdf",
+        "page": 1,
+        "score": 0.748
+      },
+      {
+        "n": 3,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.743
+      },
+      {
+        "n": 4,
+        "source": "acme_employee_handbook.pdf",
+        "page": 7,
+        "score": 0.774
+      },
+      {
+        "n": 5,
+        "source": "acme_employee_handbook.pdf",
+        "page": 8,
+        "score": 0.732
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "type": "single_doc",
+    "question": "What are the Quick Start Guides for, and who are they meant to help in particular?",
+    "reference_answer": "They suggest initial ways to use the CSF and are designed to make it accessible to smaller organizations as well as larger ones.",
+    "answer": "Quick-Start Guides (QSGs) are brief documents on specific CSF-related topics that help organizations implement the CSF by distilling specific portions into actionable \"first steps\" to improve their cybersecurity posture and manage associated risks [1]. They suggest initial ways to use the CSF, give actionable guidance on using the CSF and its online resources (including transitioning from previous versions to version 2.0), and invite readers to explore the CSF and related resources more deeply [2, 3]. \n\nRegarding who they are meant to help in particular:\n* Special attention is paid to the QSGs to ensure the CSF is relevant and readily accessible by smaller organizations as well as larger counterparts [2].\n* Specific types of QSGs (such as the Small Business QSG) provide small-to-medium businesses (SMBs)—specifically those with modest or no cybersecurity plans in place—with considerations to kick-start their cybersecurity risk management strategy [4]. Other QSGs provide guidance for all organizations (such as those for creating and using Organizational Profiles, using CSF Tiers, and Cybersecurity Supply Chain Risk Management), as well as specific practitioners like Enterprise Risk Management (ERM) practitioners [4].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_csf_2_0.pdf",
+        "page": 14,
+        "score": 0.684
+      },
+      {
+        "n": 2,
+        "source": "nist_csf_2_0.pdf",
+        "page": 5,
+        "score": 0.61
+      },
+      {
+        "n": 3,
+        "source": "nist_csf_2_0.pdf",
+        "page": 6,
+        "score": 0.549
+      },
+      {
+        "n": 4,
+        "source": "nist_csf_overview_guide.pdf",
+        "page": 4,
+        "score": 0.559
+      },
+      {
+        "n": 5,
+        "source": "nist_csf_2_0.pdf",
+        "page": 5,
+        "score": 0.576
+      }
+    ]
+  }
+}
