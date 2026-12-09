@@ -97,7 +97,7 @@ One question moves these numbers by about 2.6 points, so differences of one or t
 Python 3.12 is recommended.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/enterprise-knowledge-assistant.git
+git clone https://github.com/reeyabharati/enterprise-knowledge-assistant.git
 cd enterprise-knowledge-assistant
 python3.12 -m venv .venv
 source .venv/bin/activate
