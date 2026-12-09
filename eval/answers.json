@@ -918,5 +918,537 @@
         "score": 0.576
       }
     ]
+  },
+  "46": {
+    "id": 46,
+    "type": "unanswerable",
+    "question": "What is Acme's stock option vesting schedule for new employees?",
+    "reference_answer": "Not in the documents.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "34": {
+    "id": 34,
+    "type": "single_doc",
+    "question": "What details must be written down when logging a gift or hospitality at Acme?",
+    "reference_answer": "The date, parties involved, description, estimated value and business justification.",
+    "answer": "When logging a gift or hospitality in the Acme Gifts Register, entries must include the date, parties involved, description, estimated value, and business justification [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.762
+      },
+      {
+        "n": 2,
+        "source": "acme_employee_handbook.pdf",
+        "page": 3,
+        "score": 0.741
+      },
+      {
+        "n": 3,
+        "source": "acme_employee_handbook.pdf",
+        "page": 4,
+        "score": 0.748
+      },
+      {
+        "n": 4,
+        "source": "acme_employee_handbook.pdf",
+        "page": 3,
+        "score": 0.64
+      },
+      {
+        "n": 5,
+        "source": "acme_employee_handbook.pdf",
+        "page": 1,
+        "score": 0.706
+      }
+    ]
+  },
+  "19": {
+    "id": 19,
+    "type": "unanswerable",
+    "question": "What is a good recipe for chocolate cake?",
+    "reference_answer": "Not in the documents.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "9": {
+    "id": 9,
+    "type": "single_doc",
+    "question": "Which generative AI risk covers confidently stated content that is actually false?",
+    "reference_answer": "Confabulation, also called hallucination or fabrication, where users may be misled or deceived by confidently stated but false content.",
+    "answer": "The generative AI risk that covers confidently stated content that is actually false is called **Confabulation** (also colloquially referred to as \"hallucinations\" or \"fabrications\") [1, 5].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_genai_profile.pdf",
+        "page": 10,
+        "score": 0.671
+      },
+      {
+        "n": 2,
+        "source": "nist_genai_profile.pdf",
+        "page": 5,
+        "score": 0.685
+      },
+      {
+        "n": 3,
+        "source": "nist_genai_profile.pdf",
+        "page": 14,
+        "score": 0.775
+      },
+      {
+        "n": 4,
+        "source": "nist_genai_profile.pdf",
+        "page": 10,
+        "score": 0.693
+      },
+      {
+        "n": 5,
+        "source": "nist_genai_profile.pdf",
+        "page": 8,
+        "score": 0.647
+      }
+    ]
+  },
+  "42": {
+    "id": 42,
+    "type": "unanswerable",
+    "question": "What fine does the AI RMF set for each violation by a company that deploys a biased AI system?",
+    "reference_answer": "Not in the documents.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "14": {
+    "id": 14,
+    "type": "single_doc",
+    "question": "What must an employee do after receiving a non-government gift worth between $76 and $250?",
+    "reference_answer": "Disclose it to their manager and log it in the Gifts Register within 10 business days.",
+    "answer": "After receiving a non-government gift worth between $76 and $250, an employee must disclose it to their manager and log it in the Gifts Register within 10 business days [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "acme_employee_handbook.pdf",
+        "page": 3,
+        "score": 0.742
+      },
+      {
+        "n": 2,
+        "source": "acme_employee_handbook.pdf",
+        "page": 4,
+        "score": 0.749
+      },
+      {
+        "n": 3,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.635
+      },
+      {
+        "n": 4,
+        "source": "acme_employee_handbook.pdf",
+        "page": 4,
+        "score": 0.678
+      },
+      {
+        "n": 5,
+        "source": "acme_employee_handbook.pdf",
+        "page": 3,
+        "score": 0.625
+      }
+    ]
+  },
+  "23": {
+    "id": 23,
+    "type": "single_doc",
+    "question": "Which security concerns does the AI RMF name as common for AI systems?",
+    "reference_answer": "Adversarial examples, data poisoning, and the exfiltration of models, training data or other intellectual property through AI system endpoints.",
+    "answer": "Based on the provided documents, common security concerns related to AI systems include:\n\n* Concerns related to the confidentiality, integrity, and availability of the system and its training and output data, as well as the general security of the underlying software and hardware [1].\n* Adversarial examples, data poisoning, and the exfiltration of models, training data, or other intellectual property through AI system endpoints [5].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 13,
+        "score": 0.777
+      },
+      {
+        "n": 2,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 44,
+        "score": 0.73
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 44,
+        "score": 0.727
+      },
+      {
+        "n": 4,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 13,
+        "score": 0.755
+      },
+      {
+        "n": 5,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 20,
+        "score": 0.671
+      }
+    ]
+  },
+  "31": {
+    "id": 31,
+    "type": "single_doc",
+    "question": "What are biological design tools, and why does the profile single them out?",
+    "reference_answer": "They are highly specialized AI systems trained on scientific data that aid chemical and biological design, and they may augment design capabilities beyond what text-based LLMs provide, so their potential for harm needs assessing.",
+    "answer": "Biological design tools (BDTs) are highly specialized AI systems trained on scientific data that aid in chemical and biological design [1]. \n\nThe profile singles them out because they may augment design capabilities in chemistry and biology beyond what text-based large language models (LLMs) are able to provide [1, 2]. As these models become more efficacious for beneficial uses, it is important to assess their potential to be used for harm, such as the ideation and design of novel harmful chemical or biological agents [2].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_genai_profile.pdf",
+        "page": 9,
+        "score": 0.711
+      },
+      {
+        "n": 2,
+        "source": "nist_genai_profile.pdf",
+        "page": 9,
+        "score": 0.657
+      },
+      {
+        "n": 3,
+        "source": "nist_genai_profile.pdf",
+        "page": 61,
+        "score": 0.583
+      },
+      {
+        "n": 4,
+        "source": "nist_csf_2_0.pdf",
+        "page": 12,
+        "score": 0.594
+      },
+      {
+        "n": 5,
+        "source": "nist_genai_profile.pdf",
+        "page": 5,
+        "score": 0.631
+      }
+    ]
+  },
+  "20": {
+    "id": 20,
+    "type": "unanswerable",
+    "question": "What does the CSF say about quantum-safe encryption algorithms?",
+    "reference_answer": "Not in the documents.",
+    "answer": "I couldn't find this in the provided documents.",
+    "refused": true,
+    "cited_expected": null,
+    "sources": []
+  },
+  "26": {
+    "id": 26,
+    "type": "single_doc",
+    "question": "Which other fields should AI safety risk management take cues from?",
+    "reference_answer": "Fields such as transportation and healthcare, aligning with existing sector- or application-specific guidelines or standards.",
+    "answer": "AI safety risk management approaches should take cues from efforts and guidelines for safety in fields such as transportation and healthcare [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 20,
+        "score": 0.802
+      },
+      {
+        "n": 2,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 19,
+        "score": 0.787
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 19,
+        "score": 0.821
+      },
+      {
+        "n": 4,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 47,
+        "score": 0.752
+      },
+      {
+        "n": 5,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 13,
+        "score": 0.73
+      }
+    ]
+  },
+  "32": {
+    "id": 32,
+    "type": "single_doc",
+    "question": "How can generative AI affect an organization's exposure to targeted cyberattacks?",
+    "reference_answer": "It can increase the attack surface for targeted cyberattacks, which may compromise a system's availability or the confidentiality or integrity of training data, code or model weights.",
+    "answer": "Generative AI can increase the attack surface for targeted cyberattacks, which may compromise a system’s availability or the confidentiality or integrity of training data, code, or model weights [4].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_genai_profile.pdf",
+        "page": 59,
+        "score": 0.769
+      },
+      {
+        "n": 2,
+        "source": "nist_genai_profile.pdf",
+        "page": 14,
+        "score": 0.759
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 44,
+        "score": 0.754
+      },
+      {
+        "n": 4,
+        "source": "nist_genai_profile.pdf",
+        "page": 9,
+        "score": 0.714
+      },
+      {
+        "n": 5,
+        "source": "nist_genai_profile.pdf",
+        "page": 51,
+        "score": 0.729
+      }
+    ]
+  },
+  "33": {
+    "id": 33,
+    "type": "single_doc",
+    "question": "How often does Acme audit its Gifts Register?",
+    "reference_answer": "Quarterly.",
+    "answer": "Acme audits its Gifts Register quarterly [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "acme_employee_handbook.pdf",
+        "page": 5,
+        "score": 0.765
+      },
+      {
+        "n": 2,
+        "source": "acme_employee_handbook.pdf",
+        "page": 3,
+        "score": 0.612
+      },
+      {
+        "n": 3,
+        "source": "acme_employee_handbook.pdf",
+        "page": 4,
+        "score": 0.673
+      },
+      {
+        "n": 4,
+        "source": "acme_employee_handbook.pdf",
+        "page": 3,
+        "score": 0.699
+      },
+      {
+        "n": 5,
+        "source": "acme_employee_handbook.pdf",
+        "page": 7,
+        "score": 0.707
+      }
+    ]
+  },
+  "17": {
+    "id": 17,
+    "type": "multi_doc",
+    "question": "How do CSF 2.0 and the AI RMF each deal with an organization's reliance on outside suppliers or third parties?",
+    "reference_answer": "CSF 2.0 gives added emphasis to supply chains (with governance). The AI RMF notes that third-party data, software and hardware can speed development but complicate risk measurement.",
+    "answer": "Based on the provided documents, CSF 2.0 and the AI RMF address third parties and outside suppliers in the following ways:\n\n* **NIST CSF 2.0:** Addresses third-party and supply chain risks through specific provisions (such as GV.SC-05 through GV.SC-10) [2]. These include establishing and integrating cybersecurity requirements into contracts, performing planning and due diligence prior to entering relationships, assessing and monitoring risks posed by suppliers over the course of the relationship, including relevant third parties in incident planning and recovery, integrating supply chain practices into enterprise risk management, and including provisions for activities after a partnership or service concludes [2]. Additionally, organizations can use the CSF externally to oversee or communicate with third parties [4].\n* **NIST AI RMF:** Defines third-party entities as providers, developers, vendors, and evaluators of data, algorithms, models, systems, and related services who are external to the organization's design, development, or deployment team [1]. These third-party entities are responsible for AI design and development tasks (in whole or in part), and the technologies they provide may be complex or opaque, with risk tolerances that may not align with the deploying or operating organization [1].",
+    "refused": false,
+    "cited_expected": false,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 42,
+        "score": 0.713
+      },
+      {
+        "n": 2,
+        "source": "nist_csf_2_0.pdf",
+        "page": 23,
+        "score": 0.666
+      },
+      {
+        "n": 3,
+        "source": "nist_csf_2_0.pdf",
+        "page": 5,
+        "score": 0.683
+      },
+      {
+        "n": 4,
+        "source": "nist_csf_2_0.pdf",
+        "page": 15,
+        "score": 0.637
+      },
+      {
+        "n": 5,
+        "source": "nist_csf_overview_guide.pdf",
+        "page": 2,
+        "score": 0.666
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "type": "single_doc",
+    "question": "Why would an organization build current and target profiles?",
+    "reference_answer": "To compare where it is now with where it wants or needs to be, so it can implement and assess security controls more quickly.",
+    "answer": "An organization builds current and target state Organizational Profiles for the following reasons:\n\n* To compare where they are versus where they want or need to be, which allows them to implement and assess security controls more quickly [1].\n* To understand, tailor, assess, prioritize, and communicate the Core’s outcomes by considering their mission objectives, stakeholder expectations, threat landscape, and requirements [5].\n* A Current Profile can be used to document and communicate the organization's cybersecurity capabilities and known opportunities for improvement with external stakeholders, such as business partners or prospective customers [2].\n* A Target Profile can help express the organization's cybersecurity risk management requirements and expectations to suppliers, partners, and other third parties as a target for those parties to achieve [2].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_csf_2_0.pdf",
+        "page": 5,
+        "score": 0.747
+      },
+      {
+        "n": 2,
+        "source": "nist_csf_2_0.pdf",
+        "page": 12,
+        "score": 0.787
+      },
+      {
+        "n": 3,
+        "source": "nist_csf_2_0.pdf",
+        "page": 16,
+        "score": 0.735
+      },
+      {
+        "n": 4,
+        "source": "nist_csf_2_0.pdf",
+        "page": 12,
+        "score": 0.726
+      },
+      {
+        "n": 5,
+        "source": "nist_csf_2_0.pdf",
+        "page": 11,
+        "score": 0.714
+      }
+    ]
+  },
+  "27": {
+    "id": 27,
+    "type": "single_doc",
+    "question": "Why does the AI RMF say transparency matters when an AI system produces wrong or harmful outputs?",
+    "reference_answer": "Transparency is often necessary for actionable redress related to AI system outputs that are incorrect or lead to negative impacts.",
+    "answer": "Transparency is often necessary for actionable redress related to AI system outputs that are incorrect or otherwise lead to negative impacts [3].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 21,
+        "score": 0.752
+      },
+      {
+        "n": 2,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 22,
+        "score": 0.728
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 20,
+        "score": 0.727
+      },
+      {
+        "n": 4,
+        "source": "nist_genai_profile.pdf",
+        "page": 48,
+        "score": 0.749
+      },
+      {
+        "n": 5,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 6,
+        "score": 0.74
+      }
+    ]
+  },
+  "25": {
+    "id": 25,
+    "type": "single_doc",
+    "question": "Besides early planning, what practical approaches does the AI RMF mention for AI safety?",
+    "reference_answer": "Rigorous simulation and in-domain testing, real-time monitoring, and the ability to shut down, modify or have human intervention in systems that deviate from expected behavior.",
+    "answer": "Besides early planning and design, practical approaches for AI safety mentioned in the AI RMF include:\n\n* Rigorous simulation and in-domain testing [1].\n* Real-time monitoring [1].\n* The ability to shut down, modify, or have human intervention in systems that deviate from intended or expected functionality [1].",
+    "refused": false,
+    "cited_expected": true,
+    "sources": [
+      {
+        "n": 1,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 20,
+        "score": 0.827
+      },
+      {
+        "n": 2,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 47,
+        "score": 0.793
+      },
+      {
+        "n": 3,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 44,
+        "score": 0.754
+      },
+      {
+        "n": 4,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 7,
+        "score": 0.738
+      },
+      {
+        "n": 5,
+        "source": "nist_ai_rmf_1_0.pdf",
+        "page": 45,
+        "score": 0.78
+      }
+    ]
   }
 }

@@ -2,10 +2,10 @@
   "summary": {
     "all": {
       "questions": 38,
-      "hit@1": 0.316,
-      "hit@3": 0.605,
-      "hit@5": 0.605,
-      "mrr": 0.439
+      "hit@1": 0.368,
+      "hit@3": 0.579,
+      "hit@5": 0.632,
+      "mrr": 0.469
     },
     "multi_doc": {
       "questions": 4,
@@ -16,10 +16,10 @@
     },
     "single_doc": {
       "questions": 34,
-      "hit@1": 0.353,
-      "hit@3": 0.676,
-      "hit@5": 0.676,
-      "mrr": 0.49
+      "hit@1": 0.412,
+      "hit@3": 0.647,
+      "hit@5": 0.706,
+      "mrr": 0.525
     }
   },
   "answerable": [
@@ -28,7 +28,7 @@
       "type": "single_doc",
       "question": "What kinds of organizations is CSF 2.0 meant for, and does their maturity level matter?",
       "rank": 3,
-      "top_score": 0.713,
+      "top_score": 0.717,
       "retrieved": [
         "nist_csf_2_0.pdf p2",
         "nist_csf_overview_guide.pdf p2",
@@ -41,25 +41,25 @@
       "id": 2,
       "type": "single_doc",
       "question": "What two topics get more emphasis in CSF 2.0 than in earlier versions?",
-      "rank": null,
-      "top_score": 0.684,
+      "rank": 4,
+      "top_score": 0.685,
       "retrieved": [
         "nist_csf_overview_guide.pdf p2",
         "nist_csf_2_0.pdf p2",
         "nist_csf_overview_guide.pdf p3",
-        "nist_csf_2_0.pdf p2",
-        "nist_csf_2_0.pdf p20"
+        "nist_csf_2_0.pdf p5",
+        "nist_csf_2_0.pdf p2"
       ]
     },
     {
       "id": 3,
       "type": "single_doc",
       "question": "Why would an organization build current and target profiles?",
-      "rank": 2,
-      "top_score": 0.758,
+      "rank": 1,
+      "top_score": 0.771,
       "retrieved": [
-        "nist_csf_2_0.pdf p12",
         "nist_csf_2_0.pdf p5",
+        "nist_csf_2_0.pdf p12",
         "nist_csf_2_0.pdf p16",
         "nist_csf_2_0.pdf p12",
         "nist_csf_2_0.pdf p11"
@@ -98,7 +98,7 @@
       "type": "single_doc",
       "question": "Why does using third-party data or software make AI risk harder to measure?",
       "rank": 1,
-      "top_score": 0.813,
+      "top_score": 0.816,
       "retrieved": [
         "nist_ai_rmf_1_0.pdf p10",
         "nist_ai_rmf_1_0.pdf p10",
@@ -112,13 +112,13 @@
       "type": "single_doc",
       "question": "What does the AI RMF recommend for risks that are new or still developing?",
       "rank": null,
-      "top_score": 0.808,
+      "top_score": 0.814,
       "retrieved": [
         "nist_ai_rmf_1_0.pdf p47",
         "nist_ai_rmf_1_0.pdf p7",
         "nist_ai_rmf_1_0.pdf p47",
-        "nist_ai_rmf_1_0.pdf p6",
-        "nist_genai_profile.pdf p5"
+        "nist_ai_rmf_1_0.pdf p12",
+        "nist_ai_rmf_1_0.pdf p44"
       ]
     },
     {
@@ -126,13 +126,13 @@
       "type": "single_doc",
       "question": "If an AI risk is hard to measure, can we conclude the system is high risk or low risk?",
       "rank": 1,
-      "top_score": 0.755,
+      "top_score": 0.759,
       "retrieved": [
         "nist_ai_rmf_1_0.pdf p10",
-        "nist_ai_rmf_1_0.pdf p11",
         "nist_ai_rmf_1_0.pdf p19",
         "nist_ai_rmf_1_0.pdf p11",
-        "nist_ai_rmf_1_0.pdf p36"
+        "nist_ai_rmf_1_0.pdf p11",
+        "nist_ai_rmf_1_0.pdf p6"
       ]
     },
     {
@@ -140,13 +140,13 @@
       "type": "single_doc",
       "question": "Which generative AI risk covers confidently stated content that is actually false?",
       "rank": 2,
-      "top_score": 0.769,
+      "top_score": 0.768,
       "retrieved": [
         "nist_genai_profile.pdf p14",
         "nist_genai_profile.pdf p10",
         "nist_genai_profile.pdf p1",
         "nist_genai_profile.pdf p64",
-        "nist_genai_profile.pdf p47"
+        "nist_ai_rmf_1_0.pdf p44"
       ]
     },
     {
@@ -154,13 +154,13 @@
       "type": "single_doc",
       "question": "How does the Generative AI Profile describe the data privacy risk?",
       "rank": null,
-      "top_score": 0.773,
+      "top_score": 0.798,
       "retrieved": [
+        "nist_genai_profile.pdf p5",
         "nist_genai_profile.pdf p34",
+        "nist_genai_profile.pdf p5",
         "nist_ai_rmf_1_0.pdf p22",
-        "nist_genai_profile.pdf p39",
-        "nist_genai_profile.pdf p1",
-        "nist_genai_profile.pdf p11"
+        "nist_genai_profile.pdf p1"
       ]
     },
     {
@@ -168,13 +168,13 @@
       "type": "single_doc",
       "question": "Which generative AI risk relates to the computing power needed to train and run models?",
       "rank": null,
-      "top_score": 0.737,
+      "top_score": 0.754,
       "retrieved": [
-        "nist_genai_profile.pdf p5",
-        "nist_ai_rmf_1_0.pdf p43",
+        "nist_ai_rmf_1_0.pdf p44",
         "nist_genai_profile.pdf p12",
-        "nist_ai_rmf_1_0.pdf p43",
-        "nist_ai_rmf_1_0.pdf p44"
+        "nist_genai_profile.pdf p5",
+        "nist_ai_rmf_1_0.pdf p6",
+        "nist_ai_rmf_1_0.pdf p43"
       ]
     },
     {
@@ -182,7 +182,7 @@
       "type": "single_doc",
       "question": "How quickly must an Acme employee report a conflict of interest, and to whom?",
       "rank": null,
-      "top_score": 0.795,
+      "top_score": 0.794,
       "retrieved": [
         "acme_employee_handbook.pdf p2",
         "acme_employee_handbook.pdf p9",
@@ -196,11 +196,11 @@
       "type": "single_doc",
       "question": "Can an Acme employee accept a small gift card from a business contact?",
       "rank": 1,
-      "top_score": 0.745,
+      "top_score": 0.744,
       "retrieved": [
         "acme_employee_handbook.pdf p3",
-        "acme_employee_handbook.pdf p4",
         "acme_employee_handbook.pdf p5",
+        "acme_employee_handbook.pdf p4",
         "acme_employee_handbook.pdf p8",
         "acme_employee_handbook.pdf p8"
       ]
@@ -210,7 +210,7 @@
       "type": "single_doc",
       "question": "What must an employee do after receiving a non-government gift worth between $76 and $250?",
       "rank": 2,
-      "top_score": 0.746,
+      "top_score": 0.75,
       "retrieved": [
         "acme_employee_handbook.pdf p4",
         "acme_employee_handbook.pdf p3",
@@ -252,13 +252,13 @@
       "type": "multi_doc",
       "question": "How do CSF 2.0 and the AI RMF each deal with an organization's reliance on outside suppliers or third parties?",
       "rank": null,
-      "top_score": 0.725,
+      "top_score": 0.73,
       "retrieved": [
         "nist_ai_rmf_1_0.pdf p7",
         "nist_ai_rmf_1_0.pdf p7",
         "nist_csf_2_0.pdf p19",
-        "nist_genai_profile.pdf p5",
-        "nist_ai_rmf_1_0.pdf p47"
+        "nist_ai_rmf_1_0.pdf p47",
+        "nist_ai_rmf_1_0.pdf p42"
       ]
     },
     {
@@ -269,23 +269,23 @@
       "top_score": 0.773,
       "retrieved": [
         "nist_csf_2_0.pdf p19",
-        "nist_genai_profile.pdf p5",
+        "nist_ai_rmf_1_0.pdf p44",
         "nist_csf_2_0.pdf p5",
         "nist_csf_2_0.pdf p2",
-        "nist_ai_rmf_1_0.pdf p43"
+        "nist_genai_profile.pdf p5"
       ]
     },
     {
       "id": 22,
       "type": "single_doc",
       "question": "How does the AI RMF distinguish between the security and the resilience of an AI system?",
-      "rank": 2,
-      "top_score": 0.775,
+      "rank": 1,
+      "top_score": 0.796,
       "retrieved": [
-        "nist_ai_rmf_1_0.pdf p6",
         "nist_ai_rmf_1_0.pdf p20",
         "nist_ai_rmf_1_0.pdf p47",
-        "nist_ai_rmf_1_0.pdf p20",
+        "nist_ai_rmf_1_0.pdf p7",
+        "nist_ai_rmf_1_0.pdf p6",
         "nist_ai_rmf_1_0.pdf p25"
       ]
     },
@@ -294,13 +294,13 @@
       "type": "single_doc",
       "question": "Which security concerns does the AI RMF name as common for AI systems?",
       "rank": null,
-      "top_score": 0.804,
+      "top_score": 0.794,
       "retrieved": [
         "nist_ai_rmf_1_0.pdf p44",
         "nist_ai_rmf_1_0.pdf p6",
-        "nist_ai_rmf_1_0.pdf p44",
         "nist_ai_rmf_1_0.pdf p47",
-        "nist_genai_profile.pdf p5"
+        "nist_ai_rmf_1_0.pdf p44",
+        "nist_ai_rmf_1_0.pdf p7"
       ]
     },
     {
@@ -308,13 +308,13 @@
       "type": "single_doc",
       "question": "What does transparency mean in the AI RMF's description of trustworthy AI?",
       "rank": 1,
-      "top_score": 0.781,
+      "top_score": 0.782,
       "retrieved": [
         "nist_ai_rmf_1_0.pdf p20",
+        "nist_ai_rmf_1_0.pdf p7",
         "nist_ai_rmf_1_0.pdf p17",
-        "nist_genai_profile.pdf p5",
-        "nist_ai_rmf_1_0.pdf p21",
-        "nist_ai_rmf_1_0.pdf p7"
+        "nist_ai_rmf_1_0.pdf p7",
+        "nist_ai_rmf_1_0.pdf p8"
       ]
     },
     {
@@ -322,41 +322,41 @@
       "type": "single_doc",
       "question": "Besides early planning, what practical approaches does the AI RMF mention for AI safety?",
       "rank": null,
-      "top_score": 0.813,
+      "top_score": 0.815,
       "retrieved": [
         "nist_ai_rmf_1_0.pdf p47",
-        "nist_ai_rmf_1_0.pdf p47",
         "nist_ai_rmf_1_0.pdf p44",
+        "nist_ai_rmf_1_0.pdf p47",
         "nist_ai_rmf_1_0.pdf p7",
-        "nist_ai_rmf_1_0.pdf p6"
+        "nist_ai_rmf_1_0.pdf p8"
       ]
     },
     {
       "id": 26,
       "type": "single_doc",
       "question": "Which other fields should AI safety risk management take cues from?",
-      "rank": 3,
-      "top_score": 0.786,
+      "rank": 1,
+      "top_score": 0.792,
       "retrieved": [
-        "nist_ai_rmf_1_0.pdf p19",
-        "nist_ai_rmf_1_0.pdf p44",
         "nist_ai_rmf_1_0.pdf p20",
-        "nist_genai_profile.pdf p7",
-        "nist_ai_rmf_1_0.pdf p12"
+        "nist_ai_rmf_1_0.pdf p19",
+        "nist_ai_rmf_1_0.pdf p12",
+        "nist_ai_rmf_1_0.pdf p44",
+        "nist_genai_profile.pdf p7"
       ]
     },
     {
       "id": 27,
       "type": "single_doc",
       "question": "Why does the AI RMF say transparency matters when an AI system produces wrong or harmful outputs?",
-      "rank": 1,
-      "top_score": 0.771,
+      "rank": 4,
+      "top_score": 0.761,
       "retrieved": [
-        "nist_ai_rmf_1_0.pdf p20",
+        "nist_ai_rmf_1_0.pdf p44",
         "nist_ai_rmf_1_0.pdf p21",
-        "nist_ai_rmf_1_0.pdf p13",
         "nist_ai_rmf_1_0.pdf p6",
-        "nist_ai_rmf_1_0.pdf p20"
+        "nist_ai_rmf_1_0.pdf p20",
+        "nist_ai_rmf_1_0.pdf p13"
       ]
     },
     {
@@ -364,13 +364,13 @@
       "type": "single_doc",
       "question": "What does the Generative AI Profile say about intellectual property as a risk?",
       "rank": null,
-      "top_score": 0.761,
+      "top_score": 0.792,
       "retrieved": [
+        "nist_genai_profile.pdf p5",
         "nist_genai_profile.pdf p1",
+        "nist_genai_profile.pdf p5",
         "nist_genai_profile.pdf p30",
-        "nist_genai_profile.pdf p2",
-        "nist_genai_profile.pdf p31",
-        "nist_genai_profile.pdf p5"
+        "nist_genai_profile.pdf p2"
       ]
     },
     {
@@ -378,13 +378,13 @@
       "type": "single_doc",
       "question": "Which generative AI risk is about plugging in outside components whose origin can't be traced?",
       "rank": null,
-      "top_score": 0.718,
+      "top_score": 0.734,
       "retrieved": [
         "nist_ai_rmf_1_0.pdf p44",
-        "nist_genai_profile.pdf p5",
+        "nist_genai_profile.pdf p6",
         "nist_genai_profile.pdf p6",
         "nist_genai_profile.pdf p5",
-        "nist_genai_profile.pdf p6"
+        "nist_genai_profile.pdf p8"
       ]
     },
     {
@@ -392,7 +392,7 @@
       "type": "single_doc",
       "question": "What did recent research find about how much LLMs help with planning biological attacks?",
       "rank": 1,
-      "top_score": 0.781,
+      "top_score": 0.761,
       "retrieved": [
         "nist_genai_profile.pdf p9",
         "nist_genai_profile.pdf p10",
@@ -406,13 +406,13 @@
       "type": "single_doc",
       "question": "What are biological design tools, and why does the profile single them out?",
       "rank": 1,
-      "top_score": 0.682,
+      "top_score": 0.689,
       "retrieved": [
         "nist_genai_profile.pdf p9",
         "nist_ai_rmf_1_0.pdf p40",
-        "nist_ai_rmf_1_0.pdf p46",
-        "nist_ai_rmf_1_0.pdf p41",
-        "nist_ai_rmf_1_0.pdf p38"
+        "nist_ai_rmf_1_0.pdf p38",
+        "nist_genai_profile.pdf p27",
+        "nist_genai_profile.pdf p5"
       ]
     },
     {
@@ -420,13 +420,13 @@
       "type": "single_doc",
       "question": "How can generative AI affect an organization's exposure to targeted cyberattacks?",
       "rank": null,
-      "top_score": 0.765,
+      "top_score": 0.769,
       "retrieved": [
         "nist_genai_profile.pdf p59",
         "nist_genai_profile.pdf p14",
+        "nist_genai_profile.pdf p6",
         "nist_genai_profile.pdf p14",
-        "nist_ai_rmf_1_0.pdf p43",
-        "nist_ai_rmf_1_0.pdf p6"
+        "nist_ai_rmf_1_0.pdf p43"
       ]
     },
     {
@@ -440,7 +440,7 @@
         "acme_employee_handbook.pdf p3",
         "acme_employee_handbook.pdf p8",
         "acme_employee_handbook.pdf p7",
-        "acme_employee_handbook.pdf p4"
+        "acme_employee_handbook.pdf p1"
       ]
     },
     {
@@ -448,7 +448,7 @@
       "type": "single_doc",
       "question": "What details must be written down when logging a gift or hospitality at Acme?",
       "rank": 2,
-      "top_score": 0.753,
+      "top_score": 0.754,
       "retrieved": [
         "acme_employee_handbook.pdf p3",
         "acme_employee_handbook.pdf p5",
@@ -468,7 +468,7 @@
         "acme_employee_handbook.pdf p9",
         "acme_employee_handbook.pdf p2",
         "acme_employee_handbook.pdf p1",
-        "acme_employee_handbook.pdf p2"
+        "acme_employee_handbook.pdf p10"
       ]
     },
     {
@@ -504,7 +504,7 @@
       "type": "single_doc",
       "question": "Which employment activities does Acme's equal opportunity policy cover?",
       "rank": 3,
-      "top_score": 0.727,
+      "top_score": 0.728,
       "retrieved": [
         "acme_employee_handbook.pdf p2",
         "acme_employee_handbook.pdf p1",
@@ -532,12 +532,12 @@
       "type": "multi_doc",
       "question": "How do the AI RMF and the Generative AI Profile each treat the use of third-party components or data?",
       "rank": null,
-      "top_score": 0.779,
+      "top_score": 0.804,
       "retrieved": [
+        "nist_genai_profile.pdf p5",
+        "nist_genai_profile.pdf p5",
         "nist_ai_rmf_1_0.pdf p38",
         "nist_ai_rmf_1_0.pdf p39",
-        "nist_ai_rmf_1_0.pdf p47",
-        "nist_genai_profile.pdf p5",
         "nist_ai_rmf_1_0.pdf p38"
       ]
     },
@@ -546,13 +546,13 @@
       "type": "multi_doc",
       "question": "Which security concerns does the AI RMF raise, and what extra cyber exposure does the Generative AI Profile add?",
       "rank": null,
-      "top_score": 0.778,
+      "top_score": 0.804,
       "retrieved": [
+        "nist_genai_profile.pdf p5",
         "nist_ai_rmf_1_0.pdf p44",
         "nist_genai_profile.pdf p5",
         "nist_ai_rmf_1_0.pdf p38",
-        "nist_ai_rmf_1_0.pdf p44",
-        "nist_ai_rmf_1_0.pdf p6"
+        "nist_ai_rmf_1_0.pdf p44"
       ]
     }
   ],
@@ -560,17 +560,17 @@
     {
       "id": 19,
       "question": "What is a good recipe for chocolate cake?",
-      "top_score": 0.394
+      "top_score": 0.381
     },
     {
       "id": 20,
       "question": "What does the CSF say about quantum-safe encryption algorithms?",
-      "top_score": 0.687
+      "top_score": 0.685
     },
     {
       "id": 21,
       "question": "What is the penalty for filing income tax returns late in India?",
-      "top_score": 0.581
+      "top_score": 0.58
     },
     {
       "id": 42,
@@ -580,12 +580,12 @@
     {
       "id": 43,
       "question": "Which specific encryption algorithm must be used to protect AI model weights?",
-      "top_score": 0.7
+      "top_score": 0.711
     },
     {
       "id": 44,
       "question": "What compute threshold does the Generative AI Profile use to classify a model as high risk?",
-      "top_score": 0.726
+      "top_score": 0.763
     },
     {
       "id": 45,
